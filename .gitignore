@@ -1,0 +1,22 @@
+# Backups / originals
+*.bak
+*.bak.*
+*.original
+*.original.*
+
+# Caches & logs
+cache/
+Cache/
+logs/
+*.log
+
+# Machine-specific state
+config/fish/fish_variables
+config/fish/fish_history
+**/fish_history
+
+# Secrets / tokens (paranoia)
+**/*token*
+**/*secret*
+**/*.key
+**/credentials*
